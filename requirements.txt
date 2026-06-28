@@ -1,0 +1,8 @@
+mcp
+langchain-mcp-adapters
+langchain-anthropic
+langgraph
+streamlit
+pandas
+langchain
+python-dotenv
