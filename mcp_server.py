@@ -26,7 +26,7 @@ def get_order_details(order_id: str) -> str:
 
 @mcp.tool()
 def get_inventory(product_id: str) -> str:
-    """Get inventory levels for a specific product."""
+    """Get inventory levels and product name for a specific product."""
     prod = products_df[products_df['product_id'] == product_id]
     if prod.empty:
         return f"Product {product_id} not found."
