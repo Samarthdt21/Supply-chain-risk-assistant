@@ -25,9 +25,8 @@ if not api_key:
 # Ensure the Anthropic key is available in the process env
 os.environ["ANTHROPIC_API_KEY"] = api_key
 
-# Sidebar: allow selecting model name (override via env var or UI)
+
 default_model = os.getenv("ANTHROPIC_MODEL", "claude-sonnet-4-6")
-model_name = st.sidebar.text_input("Anthropic Model", value=default_model)
 
 # Initialize Conversation Memory
 if "checkpointer" not in st.session_state:
